@@ -1,19 +1,20 @@
 interface AvatarProps {
-  nickname: string,
-  realname: string
+  nickname: string;
+  realname: string;
 }
 
 function Avatar(props: AvatarProps) {
   return (
-    <div className='
+    <div
+      className="
       avatar__container 
       flex 
       flex-row
       items-center
       w-full
-      '>
-
-      <div className='avatar__photo mr-20'>
+      "
+    >
+      <div className="avatar__photo mr-20">
         <img
           className='
           rounded-full
@@ -29,24 +30,19 @@ function Avatar(props: AvatarProps) {
         />
       </div>
 
-      <div className='avatar__texts text-center justify-between'>
-
-        <div className='text__title'>
+      <div className="avatar__texts text-center justify-between">
+        <div className="text__title text-blue-400">
           <h1>{props.nickname}</h1>
         </div>
 
-        <div className='text__name mt-3'>
+        <div className="text__name mt-3 text-orange-500">
           <h2>{props.realname}</h2>
         </div>
 
-        <div className='text__follow'>
-          <button className='w-80 mt-5'>
-            Follow
-          </button>
+        <div className="text__follow">
+          <button className="w-80 mt-5 hover:bg-orange-600">Follow</button>
         </div>
-
       </div>
-
     </div>
   );
 }
