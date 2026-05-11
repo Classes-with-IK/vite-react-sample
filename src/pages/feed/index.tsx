@@ -4,12 +4,14 @@ import FeedGrid from "../../components/Grids/Index"
 function FeedPage() {
   return (
     <>
-      <div>
-        <Avatar
-          realname="Felipe Aguiar" nickname="@Felipao__DIO🚀" />
-      </div>
-      <div className="mt-10">
-        <FeedGrid />
+      <div className="bg-purple-800 rounded-md p-10">
+        <div>
+          <Avatar
+            realname="Prosper Emmanuella" nickname="@ProCode ENGINE🚀" />
+        </div>
+        <div className="mt-10">
+          <FeedGrid />
+        </div>
       </div>
     </>
   );
