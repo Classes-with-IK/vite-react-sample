@@ -14,19 +14,17 @@ function Avatar(props: AvatarProps) {
       '>
 
       <div className='avatar__photo mr-20'>
-        <img
-          className='
-          rounded-full
-          hover:scale-x-110
-          hover:scale-y-110
-          animation-delay: 999s;
-          hover:animate-
-          bg-gradient-to-r 
-          p-[6px] 
-          from-[#6EE7B7] via-[#3B82F6] to-[#9333EA]"
-          '
-          src="./src/assets/photo.png"
-        />
+       <img
+  className="
+    rounded-full
+    w-20 h-20
+    hover:scale-110
+    transition-transform duration-300
+    p-[3px]
+    bg-gradient-to-r from-[#6EE7B7] via-[#3B82F6] to-[#9333EA]
+  "
+  src="./src/assets/Bender.jpeg"
+/>
       </div>
 
       <div className='avatar__texts text-center justify-between'>
