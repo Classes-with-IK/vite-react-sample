@@ -2,10 +2,11 @@ import FeedCard from "../FeedCard";
 
 function FeedGrid() {
   return (
-    <div className="
+    <div
+      className="
       grid 
       grid-cols-3 
-      gap-4"
+      gap-5"
     >
       <FeedCard title="ProCode Casa" />
       <FeedCard title="ProCode Casa" />
@@ -19,7 +20,6 @@ function FeedGrid() {
       <FeedCard title="ProCode Casa" />
       <FeedCard title="ProCode Casa" />
     </div>
-
   );
 }
 
