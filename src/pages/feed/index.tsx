@@ -6,7 +6,7 @@ function FeedPage() {
     <>
       <div>
         <Avatar
-          realname="Felipe Aguiar" nickname="@Felipao__DIO🚀" />
+          realname="Felipe Aguiar" nickname="@Big_Smart_DIO🚀" />
       </div>
       <div className="mt-10">
         <FeedGrid />
