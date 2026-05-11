@@ -7,17 +7,17 @@ function FeedGrid() {
       grid-cols-3 
       gap-4"
     >
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
 
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
 
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
-      <FeedCard title="Foto Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
+      <FeedCard title="ProCode Casa" />
     </div>
 
   );
