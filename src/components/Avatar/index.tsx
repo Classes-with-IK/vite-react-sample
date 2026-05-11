@@ -40,7 +40,7 @@ function Avatar(props: AvatarProps) {
         </div>
 
         <div className='text__follow'>
-          <button className='w-80 mt-5'>
+          <button className='w-80 mt-5 bg-blue-600 hover:text-white,bg-blue-800'>
             Follow
           </button>
         </div>
