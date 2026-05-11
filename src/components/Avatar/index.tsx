@@ -24,8 +24,9 @@ function Avatar(props: AvatarProps) {
           bg-gradient-to-r 
           p-[6px] 
           from-[#6EE7B7] via-[#3B82F6] to-[#9333EA]"
+          w-[350px]
           '
-          src="./src/assets/photo.png"
+          src="./src/assets/naruto.png"
         />
       </div>
 

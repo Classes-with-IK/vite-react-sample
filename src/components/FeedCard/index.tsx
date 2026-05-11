@@ -5,7 +5,7 @@ interface FeedProps {
 function FeedCard(props: FeedProps) {
   return (
     <div className="
-      bg-white 
+      bg-gray-100 
       rounded-lg 
       shadow-md 
       h-96
