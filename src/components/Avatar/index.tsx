@@ -16,6 +16,9 @@ function Avatar(props: AvatarProps) {
       <div className='avatar__photo mr-20'>
         <img
           className='
+          w-[350px]
+          h-[350px]
+          object-cover
           rounded-full
           hover:scale-x-110
           hover:scale-y-110
